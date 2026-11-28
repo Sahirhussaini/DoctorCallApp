@@ -1,8 +1,8 @@
-# Privacy Policy - The Barber App
+# Privacy Policy - Fasht
 
 **Effective Date:** October 9, 2026
 
-**The Barber** ("we", "our", or "us") operates **The Barber** mobile application. This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our service and the choices you have associated with that data.
+**Fasht** ("we", "our", or "us") operates **Fasht** mobile application. This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our service and the choices you have associated with that data.
 
 ## 1. Information Collection and Use
 We collect several different types of information for various purposes to provide and improve our service to you:
@@ -11,7 +11,7 @@ We collect several different types of information for various purposes to provid
 * **Device & Usage Data:** We collect information on how the service is accessed and used, including device identifiers, IP addresses, and app logs.
 
 ## 2. Use of Data
-The Barber uses the collected data for various purposes:
+Fasht uses the collected data for various purposes:
 * To provide and maintain our doorstep medical consultation service.
 * To notify you about changes to our service and active visit status.
 * To provide customer support and Barber dispatch coordination.
@@ -29,4 +29,3 @@ We may update our Privacy Policy from time to time. We will notify you of any ch
 ## 6. Contact Us
 If you have any questions about this Privacy Policy, please contact us:
 * **By email:** sahirhussaini100@gmail.com
-* **By visiting our GitHub Repository:** [https://github.com/Sahirhussaini/TheDoctor](https://github.com/Sahirhussaini/TheBarber)
